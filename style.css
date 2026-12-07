@@ -211,3 +211,35 @@ button { font: inherit; }
   .copyright { width: 100%; }
   .project-visual { height: 220px; }
 }
+
+/* Personal portrait */
+.hero-photo-wrap {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  padding: 0;
+}
+.hero-photo {
+  display: block;
+  width: min(100%, 440px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 3px;
+  filter: none;
+}
+.photo-caption {
+  width: min(100%, 440px);
+  margin-top: 12px;
+  color: #777;
+  font-size: .76rem;
+  letter-spacing: .04em;
+}
+@media (max-width: 760px) {
+  .hero-photo-wrap { margin: 10px auto 30px; width: 100%; }
+  .hero-photo { width: min(100%, 340px); }
+  .photo-caption { width: min(100%, 340px); }
+}
